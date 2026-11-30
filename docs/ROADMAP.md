@@ -22,6 +22,7 @@
 - [x] 스터디 Markdown을 Supabase에 게시하는 CLI (`scripts/publish-study-post.mjs`)
 - [x] 게시 파이프라인 단위 테스트 (`npm run test:study-pipeline`)
 - [x] GitHub 공개 저장소를 보여주는 포트폴리오 페이지 (`/projects`)
+- [x] GitHub Actions CI: main 푸시와 PR마다 lint, 타입 검사, 테스트 실행 (2026-11-30)
 
 ## 2. 배포 후 남은 수동 작업
 
